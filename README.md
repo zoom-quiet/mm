@@ -14,4 +14,4 @@
 
 - L1 zone WAF: 待具备 `Zone WAF:Edit` 权限的 Cloudflare token 后启用
 
-说明与验证: fail: the 'zoom-quiet/mm' repository has disabled issues
+说明与验证: https://github.com/zoom-quiet/mm/issues/1
